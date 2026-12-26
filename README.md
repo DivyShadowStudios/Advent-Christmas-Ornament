@@ -21,7 +21,7 @@ Price to manufacture the PCB: $6.79/-
 
 -----------------------------------------------------
 
-The gerber files n stuff are in the i dont really know but okay.zip
+The gerber files n BOM.csv and stuff are in the i dont really know but okay.zip
 
 ---------------------------------------------
 
